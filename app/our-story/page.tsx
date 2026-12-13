@@ -28,10 +28,10 @@ export default function OurStoryPage() {
           </div>
           <figure className="story-page-photo">
             <Image
-              src="/images/beans.jpg"
+              src="/images/beans.webp"
               alt="Portafilters with ground coffee, whole beans, and a finished latte"
               fill
-              priority
+              preload
               sizes="(max-width: 760px) 100vw, 55vw"
             />
             <figcaption>A slower kind of morning</figcaption>

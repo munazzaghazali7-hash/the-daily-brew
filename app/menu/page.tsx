@@ -24,10 +24,10 @@ export default function MenuPage() {
           </div>
           <figure className="menu-hero-photo">
             <Image
-              src="/images/latte-art.jpg"
+              src="/images/latte-art.webp"
               alt="A heart of latte art being poured into a cup"
               fill
-              priority
+              preload
               sizes="(max-width: 760px) 100vw, 50vw"
             />
             <figcaption>Made for the moment</figcaption>

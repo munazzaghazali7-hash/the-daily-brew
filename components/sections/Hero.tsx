@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <>
       <section className="hero">
-        <div className="hero-image"><Image src={site.hero.image} alt={site.hero.imageAlt} fill priority sizes="(max-width: 760px) 100vw, 62vw" /></div>
+        <div className="hero-image"><Image src={site.hero.image} alt={site.hero.imageAlt} fill preload sizes="(max-width: 760px) 100vw, 62vw" /></div>
         <div className="hero-shade" />
         <div className="hero-content">
           <p className="eyebrow">Coffee · pastry · pause</p>

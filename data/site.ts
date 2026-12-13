@@ -11,7 +11,7 @@ export const site = {
     kicker: "Fictional neighborhood cafe",
     title: ["Stay", "awhile"],
     lede: "Unhurried coffee, warm pastry, and a quiet hour between things. This site is a concept for an independent cafe — not a real shop.",
-    image: "/images/latte.jpg",
+    image: "/images/latte.webp",
     imageAlt:
       "Three cups of coffee with leaf-shaped latte art, set on a wooden table among potted plants",
     caption: "Concept photography",
@@ -42,25 +42,25 @@ export const site = {
 
 export const gallery = [
   {
-    src: "/images/hero.jpg",
+    src: "/images/hero.webp",
     alt: "Three people holding coffee cups together over a wooden table",
     caption: "Shared cups",
     className: "col-span-2 md:col-span-7",
   },
   {
-    src: "/images/beans.jpg",
+    src: "/images/beans.webp",
     alt: "Espresso portafilters holding a finished latte, ground coffee, and whole beans",
     caption: "From the bar",
     className: "col-span-2 md:col-span-5 md:mt-16",
   },
   {
-    src: "/images/croissant.jpg",
+    src: "/images/croissant.webp",
     alt: "Two butter croissants on a dark board, dusted with sugar",
     caption: "Pastry case",
     className: "col-span-1 md:col-span-5",
   },
   {
-    src: "/images/brunch.jpg",
+    src: "/images/brunch.webp",
     alt: "Toast topped with yogurt and berries on a blue plate, beside a bowl of fruit",
     caption: "A morning plate",
     className: "col-span-1 md:col-span-7",
