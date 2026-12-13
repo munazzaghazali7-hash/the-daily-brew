@@ -1,0 +1,127 @@
+import type { MenuCategory, MenuItem } from "@/types/menu";
+
+export const categoryLabels: Record<MenuCategory, string> = {
+  coffee: "Coffee",
+  tea: "Tea",
+  "cold-drinks": "Cold drinks",
+  food: "Food",
+};
+
+export const menuItems: MenuItem[] = [
+  {
+    id: "house-espresso",
+    name: "House Espresso",
+    description: "A short, dense shot with cocoa and toasted almond in the finish.",
+    price: 3.5,
+    category: "coffee",
+  },
+  {
+    id: "morning-pour",
+    name: "Morning Pour",
+    description: "Filter coffee brewed in small batches while the morning is still quiet.",
+    price: 4.25,
+    category: "coffee",
+    image: "/images/counter.jpg",
+    imageAlt: "Hot water poured from a kettle into a glass pour-over brewer",
+    featured: true,
+  },
+  {
+    id: "oat-latte",
+    name: "Oat Latte",
+    description: "Espresso lengthened with steamed oat milk and a thin cap of foam.",
+    price: 5,
+    category: "coffee",
+    image: "/images/latte-art.jpg",
+    imageAlt: "Steamed milk poured into a white cup, drawing a heart in the crema",
+    featured: true,
+  },
+  {
+    id: "mocha",
+    name: "Mocha",
+    description: "Espresso, dark cocoa, and milk, finished with a little foam.",
+    price: 5.5,
+    category: "coffee",
+  },
+  {
+    id: "cortado",
+    name: "Cortado",
+    description: "Equal parts espresso and warm milk in a small glass.",
+    price: 4,
+    category: "coffee",
+  },
+  {
+    id: "earl-grey",
+    name: "Earl Grey",
+    description: "Black tea with bergamot, served in a pot for one.",
+    price: 3.75,
+    category: "tea",
+  },
+  {
+    id: "jasmine",
+    name: "Jasmine Green",
+    description: "A light green tea with a soft floral steam.",
+    price: 3.75,
+    category: "tea",
+  },
+  {
+    id: "chamomile",
+    name: "Chamomile",
+    description: "A caffeine-free infusion for the later part of the day.",
+    price: 3.5,
+    category: "tea",
+  },
+  {
+    id: "iced-pour",
+    name: "Iced Pour",
+    description: "Filter coffee cooled over ice, served without syrup.",
+    price: 4.5,
+    category: "cold-drinks",
+  },
+  {
+    id: "cold-brew",
+    name: "Cold Brew",
+    description: "Steeped overnight and poured over a single large cube.",
+    price: 4.75,
+    category: "cold-drinks",
+  },
+  {
+    id: "citrus-tonic",
+    name: "Citrus Tonic",
+    description: "Espresso, tonic, and a strip of orange peel.",
+    price: 5.25,
+    category: "cold-drinks",
+  },
+  {
+    id: "butter-croissant",
+    name: "Butter Croissant",
+    description: "Laminated pastry with a shattering crust and a soft center.",
+    price: 4,
+    category: "food",
+    image: "/images/croissant.jpg",
+    imageAlt: "Two butter croissants on a dark board, dusted with sugar",
+    featured: true,
+  },
+  {
+    id: "almond-bun",
+    name: "Almond Morning Bun",
+    description: "A rolled bun with almond cream and a little sugar on top.",
+    price: 4.5,
+    category: "food",
+  },
+  {
+    id: "tomato-toast",
+    name: "Tomato Toast",
+    description: "Grilled bread, crushed tomato, olive oil, and salt.",
+    price: 8,
+    category: "food",
+  },
+  {
+    id: "yogurt-bowl",
+    name: "Yogurt and Fruit",
+    description: "Thick yogurt with seasonal fruit and a spoon of honey.",
+    price: 7.5,
+    category: "food",
+  },
+];
+
+export const featuredItems = menuItems.filter((item) => item.featured);
